@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dastan Kweka — independent researcher, analyst and writer.">
+  <title>Dastan Kweka | Research, Analysis & Writing</title>
+  <style>
+    :root {
+      --ink: #17232d;
+      --muted: #64717a;
+      --accent: #9b5c36;
+      --line: #e5e8e8;
+      --paper: #fbfaf7;
+      --white: #ffffff;
+      --width: 880px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--ink); }
+    .wrap { width: min(var(--width), calc(100% - 44px)); margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 24px; padding: 22px 0;
+      font-family: Arial, sans-serif; font-size: 13px;
+    }
+    .brand { color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    main { padding: 76px 0 64px; }
+    .eyebrow {
+      font: 700 11px/1.4 Arial, sans-serif; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--accent); margin: 0 0 18px;
+    }
+    h1 { font-size: clamp(42px, 7vw, 64px); line-height: 1.04; letter-spacing: -.045em; font-weight: 400; margin: 0 0 18px; }
+    .role { font: 500 16px/1.5 Arial, sans-serif; color: var(--muted); margin: 0 0 30px; }
+    .intro { max-width: 730px; font-size: 20px; line-height: 1.6; margin: 0; }
+    .focus { margin-top: 26px; color: var(--muted); font: 13px/1.8 Arial, sans-serif; }
+    .focus strong { color: var(--ink); font-weight: 600; }
+    .links { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 32px; font: 13px Arial, sans-serif; }
+    .links a { text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 4px; }
+    section { border-top: 1px solid var(--line); padding: 34px 0 38px; }
+    h2 { font: 700 12px/1.4 Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 20px; color: var(--muted); }
+    .item { display: grid; grid-template-columns: 150px 1fr; gap: 24px; margin: 0 0 20px; }
+    .item:last-child { margin-bottom: 0; }
+    .meta { font: 12px/1.6 Arial, sans-serif; color: var(--muted); padding-top: 3px; }
+    .item h3 { font-size: 18px; line-height: 1.35; font-weight: 400; margin: 0 0 4px; }
+    .item p { font-size: 15px; line-height: 1.55; color: var(--muted); margin: 0; }
+    .small-note { color: var(--muted); font: 12px/1.6 Arial, sans-serif; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 34px; color: var(--muted); font: 12px/1.6 Arial, sans-serif; }
+    @media (max-width: 620px) {
+      .topbar { align-items: flex-start; flex-direction: column; }
+      nav { gap: 14px; }
+      main { padding-top: 54px; }
+      .item { grid-template-columns: 1fr; gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#">Dastan Kweka</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#writings">Writings</a>
+        <a href="#experience">Experience</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="about">
+    <p class="eyebrow">Independent Researcher · Analyst · Writer</p>
+    <h1>Dastan Kweka</h1>
+    <p class="role">Tanzania · Politics, governance and security</p>
+    <p class="intro">
+      I research and write on politics, political economy, governance and security,
+      with a focus on Tanzania and the wider Great Lakes region. My work combines
+      rigorous research with policy analysis to make complex political and institutional
+      developments accessible and useful to decision-makers and wider audiences.
+    </p>
+    <p class="focus"><strong>Areas of work</strong> &nbsp; Tanzanian politics · National security · Political economy · Governance · Great Lakes region</p>
+    <div class="links">
+      <a href="#writings">Selected writings</a>
+      <a href="assets/cv.pdf">Download CV</a>
+      <a href="mailto:YOUR_EMAIL@example.com">Email</a>
+    </div>
+  </main>
+
+  <div class="wrap">
+    <section id="writings">
+      <h2>Selected writings</h2>
+      <div class="item">
+        <div class="meta">Academic research</div>
+        <div>
+          <h3>Academic articles and research</h3>
+          <p>Add selected peer-reviewed articles, working papers and research reports. Link each title to its publication or full text.</p>
+        </div>
+      </div>
+      <div class="item">
+        <div class="meta">Commentary & essays</div>
+        <div>
+          <h3>Commentary and public writing</h3>
+          <p>Add selected essays, analysis and commentary published in African Arguments, The Elephant, Africa Is a Country and other outlets.</p>
+        </div>
+      </div>
+      <div class="item">
+        <div class="meta">Books & projects</div>
+        <div>
+          <h3>Books and ongoing work</h3>
+          <p>Add book projects, substantial reports and current research. Keep this list selective and update it as work appears.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Professional experience</h2>
+      <div class="item">
+        <div class="meta">Most recent</div>
+        <div>
+          <h3>Governance / Political Advisor · Embassy of Ireland, Dar es Salaam</h3>
+          <p>Policy analysis and advice on governance and political developments.</p>
+        </div>
+      </div>
+      <div class="item">
+        <div class="meta">Earlier</div>
+        <div>
+          <h3>Research and Policy Advisor · Oxfam</h3>
+          <p>Research, policy engagement and programme-related advisory work.</p>
+        </div>
+      </div>
+      <div class="item">
+        <div class="meta">Since 2020</div>
+        <div>
+          <h3>Co-founder · FIKIRANI</h3>
+          <p>Research, training and strategic advisory for public and private-sector organisations.</p>
+        </div>
+      </div>
+      <p class="small-note">Review titles, dates and descriptions against your CV before publishing.</p>
+    </section>
+
+    <section id="cv">
+      <h2>Curriculum vitae</h2>
+      <div class="item">
+        <div class="meta">Download</div>
+        <div>
+          <h3><a href="assets/cv.pdf">Curriculum vitae (PDF)</a></h3>
+          <p>Education, appointments, research, publications, selected consulting and professional experience.</p>
+          <p class="small-note">Upload your latest CV as <code>cv.pdf</code> inside an <code>assets</code> folder.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>For research enquiries, writing commissions, speaking invitations or professional collaboration:</p>
+      <p><a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> Dastan Kweka · Personal website</div>
+  </footer>
+</body>
+</html>
